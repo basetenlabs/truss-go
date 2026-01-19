@@ -1,0 +1,7 @@
+model_name: go-sdk-test
+python_version: py311
+requirements: []
+resources:
+  cpu: "1"
+  memory: 2Gi
+  use_gpu: false

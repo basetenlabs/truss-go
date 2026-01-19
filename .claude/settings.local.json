@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go mod tidy:*)",
+      "Bash(/usr/local/go/bin/go version:*)",
+      "Bash(/opt/homebrew/bin/go version:*)",
+      "Bash(brew install:*)",
+      "Bash(/opt/homebrew/bin/go mod tidy:*)",
+      "Bash(/opt/homebrew/bin/go test:*)",
+      "Bash(grep:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:app.baseten.co)",
+      "Bash(xxd:*)",
+      "Bash(go test:*)",
+      "Bash(go run:*)"
+    ]
+  }
+}
