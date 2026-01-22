@@ -68,7 +68,7 @@ remote_url = https://app.baseten.co
 
 ```go
 result, err := client.Push(ctx, "./my-truss", "my-model",
-    // Create a production deployment (default is draft)
+    // Create a production deployment (default is development)
     truss.Publish(),
 
     // Promote to production immediately
