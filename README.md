@@ -188,11 +188,11 @@ if err != nil {
 }
 ```
 
-## .trussignore
+## .truss_ignore
 
-The SDK respects `.trussignore` files in your truss directory. This file uses gitignore-style patterns to exclude files from the upload.
+The SDK respects `.truss_ignore` files in your truss directory. This file uses gitignore-style patterns to exclude files from the upload.
 
-Default exclusions (applied even without a `.trussignore` file):
+Default exclusions (applied even without a `.truss_ignore` file):
 - `.git`
 - `__pycache__`
 - `*.pyc`, `*.pyo`
@@ -200,7 +200,7 @@ Default exclusions (applied even without a `.trussignore` file):
 - `.env`, `.venv`, `venv`
 - `node_modules`
 
-Example `.trussignore`:
+Example `.truss_ignore`:
 ```
 # Exclude test files
 tests/
