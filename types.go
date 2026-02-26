@@ -150,6 +150,6 @@ type modelVersionResponse struct {
 const (
 	DefaultBaseURL     = "https://app.baseten.co"
 	DefaultTimeout     = 30 * time.Second
-	SDKVersion         = "0.12.0"
+	SDKVersion         = "0.14.2"
 	GoVersion          = "go"
 )
