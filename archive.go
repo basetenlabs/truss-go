@@ -10,7 +10,7 @@ import (
 )
 
 // createArchive creates an uncompressed tar archive of the given directory,
-// respecting .trussignore patterns. Files are placed at the root of the archive.
+// respecting .truss_ignore patterns. Files are placed at the root of the archive.
 func createArchive(dir string) (string, error) {
 	ignorePatterns, err := loadIgnorePatterns(dir)
 	if err != nil {
@@ -94,7 +94,7 @@ func createArchive(dir string) (string, error) {
 }
 
 func loadIgnorePatterns(dir string) ([]string, error) {
-	ignorePath := filepath.Join(dir, ".trussignore")
+	ignorePath := filepath.Join(dir, ".truss_ignore")
 	file, err := os.Open(ignorePath)
 	if err != nil {
 		if os.IsNotExist(err) {

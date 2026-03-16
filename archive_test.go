@@ -63,7 +63,7 @@ func TestCreateArchive(t *testing.T) {
 	}
 }
 
-func TestCreateArchiveWithTrussignore(t *testing.T) {
+func TestCreateArchiveWithTrussIgnore(t *testing.T) {
 	tmpDir := t.TempDir()
 	trussDir := filepath.Join(tmpDir, "my-truss")
 	if err := os.Mkdir(trussDir, 0755); err != nil {
@@ -74,7 +74,7 @@ func TestCreateArchiveWithTrussignore(t *testing.T) {
 	files := map[string]string{
 		"config.yaml":         "model_name: test",
 		"model/model.py":      "class Model: pass",
-		".trussignore":        "*.log\nsecrets/\n",
+		".truss_ignore":       "*.log\nsecrets/\n",
 		"debug.log":           "debug output",
 		"secrets/api_key.txt": "secret-key",
 		"data/training.csv":   "data",
